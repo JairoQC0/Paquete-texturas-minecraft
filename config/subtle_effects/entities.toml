@@ -1,0 +1,103 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+enderPearlTrail = true
+snowballTrailDensity = 0.5
+allayMagicDensity = 0.2
+vexMagicDensity = 0.2
+sheepShearFluff = true
+improvedDragonFireballTrail = true
+commandBlockMinecartParticles = "ON"
+endCrystalParticles = true
+minecartSparksDisplayType = "DEFAULT"
+minecartSparksDensity = 0.5
+slimeTrails = true
+magmaCubeTrails = true
+replaceSlimeSquishParticles = true
+replaceOozingEffectParticles = true
+replaceSpellCasterParticles = true
+ironGolemCrackParticles = true
+spectralArrowParticles = true
+wardenDeathSoulParticles = true
+xpBottleParticlesDisplayType = "DEFAULT"
+xpBottleParticlesDensity = 10
+eggSmashSoundVolume = 0.5
+freezingSnowFlakes = true
+
+[attacked]
+chickenFeathers = false
+parrotFeathers = true
+snowGolemSnowflakes = true
+
+[sleeping]
+playerSnoreChance = 1.0
+playerSnoreSoundVolume = 1.0
+playersHaveSleepingZs = false
+villagerSnoreChance = 1.0
+villagerSnoreSoundVolume = 1.0
+villagersHaveSleepingZs = false
+foxesHaveSleepingZs = false
+batsHaveSleepingZs = false
+catsHaveSleepingZs = false
+otherMobsHaveSleepingZs = false
+displaySleepingZsOnlyWhenSnoring = true
+adjustNameTagWhenSleeping = false
+
+[humanoids]
+drowningBubblesDisplayType = "DEFAULT"
+drowningBubblesDensity = 8
+drowningBubbleAlpha = 1.0
+potionRingsDisplayType = "DEFAULT"
+potionRingsParticleType = "BOTH"
+NPCsHavePotionRings = true
+
+[humanoids.frostyBreath]
+displayType = "OFF"
+alpha = 0.5
+waitTime = 60
+seasons = "DEFAULT"
+additionalBiomes = [  ]
+
+[humanoids.player]
+stomachGrowlingThreshold = 0
+stomachGrowlingVolume = 0.0
+stomachGrowlingWaitTime = 5
+heartBeatingThreshold = 0
+heartbeatVolume = 0.0
+heartBeatingWaitTime = 2
+
+[dustClouds]
+scale = 2.0
+alpha = 0.49901962
+preventWhenRaining = false
+flyIntoWall = true
+lessViewBlocking = false
+playerFell = true
+mobFell = true
+landMaceAttack = true
+playerRunning = true
+mobRunning = true
+playerRunningRequiresSpeed = false
+
+[burning]
+smoke = "DEFAULT"
+flames = true
+sparks = true
+sounds = true
+extinguishSteam = true
+
+[itemRarity]
+particlesDisplayType = "ON"
+particleColorType = "NAME_COLOR"
+mixedColorName = true
+useItemBorder = true
+colorOverrides = [  ]
+particleMaxHeight = 1.004902
+particleMaxSpeed = 0.1
+particleDensity = 0.20147058823529412
+
+[explosives]
+tntUpdateSmoke = true
+tntFlamesDensity = 1
+tntSparks = true
+creeperSmoke = "UPDATED"
+creeperSparks = true
